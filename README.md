@@ -8,7 +8,9 @@ Lab, GitHub Codespaces üzerinde tarayıcıda çalışır; bilgisayarınıza pro
 
 1. GitHub hesabınız yoksa github.com/signup adresinden kişisel bir hesap açıyorsunuz. Kayıt sırasında e-posta adresiniz doğrulanır.
 2. github.com/settings/codespaces sayfasının alt bölümündeki "Default idle timeout" alanına 10 yazıp alanın yanındaki "Save" düğmesine basıyorsunuz. Ayar yalnızca bundan sonra açılan Codespace'lere uygulandığı için Codespace'ten önce yapılır.
-3. Bu sayfanın üstündeki "Use this template" düğmesinden "Create a new repository" seçeneğine geçiyorsunuz. "Repository name" alanına `istanbul-mobilite-veri-platformu` yazıyor, "Owner" alanında kişisel hesabınızı ve görünürlükte "Public" seçeneğini bırakıp "Create repository" düğmesine basıyorsunuz. Yeni deponuzda "Code" düğmesinin altındaki "Codespaces" sekmesinden "Create codespace on main" düğmesine basıyorsunuz. İlk açılışta ortam kendini kurar ve kurulum bittiğinde terminalde "İlk kurulum tamamlandı." satırı görünür.
+3. Bu sayfanın üstündeki "Use this template" düğmesinden "Create a new repository" seçeneğine geçiyorsunuz. "Repository name" alanına `istanbul-mobilite-veri-platformu` yazıyor, "Owner" alanında kişisel hesabınızı ve görünürlükte "Public" seçeneğini bırakıp "Create repository" düğmesine basıyorsunuz. Yeni deponuzda "Code" düğmesinin alt↑ 10 yeni mesaj
+
+ındaki "Codespaces" sekmesinden "Create codespace on main" düğmesine basıyorsunuz. İlk açılışta ortam kendini kurar ve kurulum bittiğinde terminalde "İlk kurulum tamamlandı." satırı görünür.
 4. Terminalde sırayla `make veri`, `make kontrol` ve `make oturum N=01` komutlarını çalıştırıyorsunuz. `make veri` lab veri setlerini indirir ve doğrular. `make kontrol` ortamı on iki adımda sınar ve en altta TAMAM veren adımların sayısını 12/12 biçiminde yazar. `make oturum N=01` Oturum 1'in dosyalarını deponuza ekler.
 
 Bitirme projesi herkese açık bir depo olarak teslim edildiği için depo baştan "Public" açılır. Depoya parola, kimlik bilgisi ya da kişisel veri girmez.
